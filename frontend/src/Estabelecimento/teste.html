@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Busca | ReAproveita</title>
+    <link rel="stylesheet" href="../teste.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script type="module" src="../main.js"></script>
+</head>
+<body>
+    <main class="container">
+        <header class="cabecalho">
+            <span class="identificador">REAPROVEITA / LABORATÓRIO</span>
+            <h1>Busca de produtos</h1>
+            <p>Encontre produtos disponíveis para reaproveitamento.</p>
+        </header>
+
+        <section class="busca">
+            <i data-lucide="search"></i>
+
+            <input
+                type="text"
+                id="campoBusca"
+                placeholder="Buscar por produto ou categoria..."
+                autocomplete="off"
+            >
+
+            <button id="limparBusca" aria-label="Limpar busca" type="button">
+                <i data-lucide="x"></i>
+            </button>
+        </section>
+
+        <section class="informacoes">
+            <span id="quantidade">Carregando produtos...</span>
+            <span>Dados demonstrativos</span>
+        </section>
+
+        <section class="produtos" id="listaProdutos"></section>
+
+        <section class="vazio" id="mensagemVazia" hidden>
+            <i data-lucide="package-search"></i>
+            <h2>Nenhum produto encontrado</h2>
+            <p>Tente pesquisar por outro nome ou categoria.</p>
+        </section>
+    </main>
+</body>
+</html>

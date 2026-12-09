@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReAproveita</title>
+    <link rel="stylesheet" href="./src/style.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="./src/main.js"></script>
+</head>
+<body>
+<!-- Cabeçalho-->
+  <header class="header">
+        <a href="#" class="logo">
+            <i data-lucide="sprout"></i>
+            <span>ReAproveita</span>
+        </a>
+  
+     <nav class="nav" id="nav">
+      <a href="#Ideia">Sobre Nossa Ideia</a>
+      <a href="#ODS 16">Como se encaixa na ODS 12</a>
+     </nav>
+
+   
+     <!--Botão do Menu-->
+     <button class="botao-menu" id="menubotao" aria-label="Abrir Menu">
+      <i data-lucide="menu"></i>
+     </button>
+
+     <!--Direciona o leitor para entrar no projeto-->
+     <a href="#Entrar" class="header-button">Entrar <i data-lucide="arrow-right"></i></a>
+</header>
+<main>
+     <!--O começo do site, aonde fica os textos, imagens e os botões principais-->
+    <section class="parte1" id="inicio">
+     <div class="testos-pricipais">
+        <span class="eyebrow"><i data-lucide="leaf"></i> Consumo e Produção Responsável</span>
+         <h1>Seja conciente com os Alimentos  |  Não desperdice  | Ajude o próximo </h1>
+          <p>Um site com foco em um problema global que afeta milhões de pessoas.</p>
+    
+        <div class="botoes-acao">
+          <a href="#Ideia" class="primeiro-botao">Venha conhecer nossa ideia <i data-lucide="arrow-right"></i></a>
+          <a href="./src/Inicio/ods12.html" class="segundo-botao">ODS 12 <i data-lucide="arrow-right"></i></a>
+        </div>
+        <!--Indice antes da nova div-->
+        <div class="container indice">
+          <div class="indece">
+            <strong>1</strong>
+            <span>Ideia</span>
+          </div>
+          <div class="indice">
+            <strong>2</strong>
+            <span>ODS 12</span>
+          </div>
+        </div>
+      </div>
+
+      <!--Nova Div com imagem-->
+    <div class="visual">
+      <div class="hero-imagem">
+        <div class="floating-note">
+          <i data-lucide="sun"></i>
+          <span>Não desperdice</span>
+        </div>
+      </div>
+      <div class="floating-note note-bottom">
+        <i data-lucide="flower-2"></i>
+         <div>
+            <strong>Você pode ajudar</strong>
+            <span>Faça a sua parte</span>
+          </div>
+      </div>
+       <div class="hero-blob"></div>
+    </div>
+  </section>
+
+    <!--Novo catalogo-->
+        <section class="parte2" id="Ideia">
+            <div class="cabecalho-secao">
+                <span class="eyebrow">NOSSA IDEIA</span>
+                <h2>Uma nova oportunidade para os alimentos.</h2>
+                <p>O ReAproveita aproxima estabelecimentos e consumidores para transformar alimentos que poderiam ser desperdiçados em oportunidades.</p>
+            </div>
+
+            <!-- Catálogo de alimentos -->
+            <div class="controles-explorar">
+                <div class="caixa-pesquisa">
+                    <i data-lucide="search"></i>
+                    <input type="text" id="pesquisaAlimento" placeholder="Buscar um alimento...">
+                     <a href="./src/Estabelecimento/teste.html" class="botao-teste">Testar
+                     <i data-lucide="arrow-right"></i>
+        </a>
+                </div>
+            
+
+                <div class="filtros" id="filtros">
+                    <button class="filtro ativo" data-categoria="Todas"><i data-lucide="shopping-basket"></i>Todas</button>
+                    <button class="filtro" data-categoria="Frutas"><i data-lucide="apple"></i>Frutas</button>
+                    <button class="filtro" data-categoria="Verduras"><i data-lucide="carrot"></i>Verduras</button>
+                    <button class="filtro" data-categoria="Padaria"><i data-lucide="croissant"></i>Padaria</button>
+                    <button class="filtro" data-categoria="Laticínios"><i data-lucide="milk"></i>Laticínios</button>
+                    <button class="filtro" data-categoria="Outros"><i data-lucide="store"></i>Outros</button>
+                </div>
+            </div>
+
+            <!-- Produtos disponíveis -->
+            <div class="grade-produtos" id="gradeProdutos"></div>
+
+            <!-- Mensagem caso nenhum alimento seja encontrado -->
+            <div class="estado-vazio" id="estadoVazio">
+                <i data-lucide="shopping-basket"></i>
+                <h3>Nenhum alimento encontrado</h3>
+                <p>Tente pesquisar por outro nome ou categoria.</p>
+            </div>
+        </section>
+
+        <!-- Seção sobre o ODS 12 -->
+        <section class="secao-ods" id="ODS12">
+            <span class="eyebrow">OBJETIVO DE DESENVOLVIMENTO SUSTENTÁVEL</span>
+            <h2>Consumo e Produção Responsáveis.</h2>
+            <p>O ODS 12 busca garantir padrões de consumo e produção sustentáveis, incluindo a redução do desperdício de alimentos.</p>
+            <a href="https://brasil.un.org/pt-br/sdgs/12" target="_blank" rel="noopener noreferrer">
+                Conheça o ODS 12 <i data-lucide="external-link"></i>
+            </a>
+        </section>
+
+        <!-- Seção de incentivo -->
+        <section class="secao-final">
+            <div>
+                <span class="eyebrow">FAÇA PARTE DA MUDANÇA</span>
+                <h2>Pequenas atitudes podem gerar grandes transformações.</h2>
+                <p>Valorize os alimentos, economize e ajude a combater o desperdício.</p>
+            </div>
+
+            <div class="decoracao-final">
+                <i data-lucide="apple"></i>
+                <i data-lucide="leaf"></i>
+                <i data-lucide="sprout"></i>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <a href="#inicio" class="logo">
+            <i data-lucide="leaf"></i>
+            <span>ReAproveita</span>
+        </a>
+
+        <span>Menos desperdício, mais aproveitamento.</span>
+
+        <a href="#inicio" class="voltar-topo">
+            Voltar ao topo <i data-lucide="arrow-up"></i>
+        </a>
+    </footer>
+
+    <!-- Janela de detalhes do alimento -->
+    <div class="modal" id="modalProduto">
+        <div class="fundo-modal" id="fundoModal"></div>
+
+        <div class="conteudo-modal">
+            <button class="fechar-modal" id="fecharModal" aria-label="Fechar">
+                <i data-lucide="x"></i>
+            </button>
+
+            <img src="" alt="" id="imagemModal">
+
+            <div class="texto-modal">
+                <span class="eyebrow" id="categoriaModal"></span>
+                <h2 id="nomeModal"></h2>
+                <p id="descricaoModal"></p>
+
+                <div class="detalhe-modal">
+                    <span>Estabelecimento</span>
+                    <strong id="estabelecimentoModal"></strong>
+                </div>
+
+                <div class="detalhe-modal">
+                    <span>Validade</span>
+                    <strong id="validadeModal"></strong>
+                </div>
+
+                <div class="detalhe-modal">
+                    <span>Preço especial</span>
+                    <strong id="precoModal"></strong>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mensagem de aviso -->
+    <div class="aviso" id="aviso"></div>
+
+    <!-- Ativa os ícones -->
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>

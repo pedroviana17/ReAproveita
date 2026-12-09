@@ -1,0 +1,234 @@
+
+:root {
+    --principal: #FEFAE0;
+    --secundaria: #606C38;
+    --destaque: #BC6C25;
+
+    --branco: #FFFFFF;
+    --texto: #343829;
+    --texto-suave: #777A68;
+    --borda: #E8E2C9;
+
+    --sombra: 0 17px 47px rgba(48, 53, 34, 0.09);
+    --transicao: 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--principal);
+    color: var(--texto);
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+.container {
+    width: min(100% - 47px, 1100px);
+    margin: 77px auto;
+}
+
+.cabecalho {
+    margin-bottom: 37px;
+}
+
+.identificador {
+    color: var(--secundaria);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.cabecalho h1 {
+    margin-top: 17px;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(32px, 5vw, 57px);
+    color: var(--texto);
+}
+
+.cabecalho p {
+    margin-top: 13px;
+    color: var(--texto-suave);
+    font-size: 17px;
+}
+
+.busca {
+    height: 67px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 0 21px;
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 9px;
+    transition: var(--transicao);
+}
+
+.busca:focus-within {
+    border-color: var(--secundaria);
+    box-shadow: var(--sombra);
+}
+
+.busca > svg {
+    width: 21px;
+    height: 21px;
+    color: var(--secundaria);
+}
+
+.busca input {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--texto);
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.busca input::placeholder {
+    color: var(--texto-suave);
+}
+
+.busca button {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 37px;
+    height: 37px;
+    border: none;
+    border-radius: 7px;
+    background: var(--principal);
+    color: var(--secundaria);
+    cursor: pointer;
+}
+
+.busca button:hover {
+    background: var(--secundaria);
+    color: var(--branco);
+}
+
+.busca button svg {
+    width: 17px;
+    height: 17px;
+}
+
+.informacoes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 17px;
+    margin: 27px 0 19px;
+    color: var(--texto-suave);
+    font-size: 14px;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.produto {
+    padding: 23px;
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 9px;
+    box-shadow: var(--sombra);
+    transition: var(--transicao);
+}
+
+.produto:hover {
+    transform: translateY(-3px);
+    border-color: var(--secundaria);
+}
+
+.produto-categoria {
+    display: inline-flex;
+    padding: 7px 11px;
+    border-radius: 5px;
+    background: var(--principal);
+    color: var(--secundaria);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.produto h2 {
+    margin-top: 17px;
+    font-size: 19px;
+    font-weight: 600;
+    color: var(--texto);
+}
+
+.produto p {
+    margin-top: 9px;
+    color: var(--texto-suave);
+    font-size: 13px;
+}
+
+.produto strong {
+    display: block;
+    margin-top: 19px;
+    color: var(--destaque);
+    font-size: 20px;
+}
+
+.vazio {
+    padding: 67px 17px;
+    text-align: center;
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 9px;
+}
+
+.vazio > svg {
+    width: 39px;
+    height: 39px;
+    color: var(--secundaria);
+}
+
+.vazio h2 {
+    margin-top: 17px;
+    color: var(--texto);
+    font-size: 20px;
+}
+
+.vazio p {
+    margin-top: 9px;
+    color: var(--texto-suave);
+    font-size: 14px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 750px) {
+    .produtos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .container {
+        margin: 57px auto;
+    }
+}
+
+@media (max-width: 500px) {
+    .produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .informacoes {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .busca {
+        height: 57px;
+        padding: 0 13px;
+    }
+}
